@@ -13,7 +13,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icon.svg'],
         workbox: {
-          globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg}'],
+          globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,webp}'],
         },
         manifest: {
           id: '/',
